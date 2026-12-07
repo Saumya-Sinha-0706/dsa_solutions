@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public boolean compare(char a, char b){\n        if((a=='{'&&b=='}')||(a=='('&&b==')')||(a=='['&&b==']'))\n        return true;\n        return false;\n    }\n    public boolean isValid(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n        for(int i = 0 ; i< s.length(); i++){\n            char x = s.charAt(i);\n            if(x=='('||x=='{'||x=='['){\n                stack.push(x);\n                continue;\n            }\n            else if(x==')'||x=='}'||x==']'){\n                if(compare(stack.peek(),x))\n                stack.pop();\n                else\n                return false;\n            }\n        }\n        if(stack.isEmpty()==true)\n        return true;\n        return false;\n    }\n}",
+  "code": "class Solution {\n    public boolean compare(char a, char b){\n        if((a=='{'&&b=='}') ||\n           (a=='('&&b==')') ||\n           (a=='['&&b==']'))\n            return true;\n\n        return false;\n    }\n\n    public boolean isValid(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n\n        for(int i = 0; i < s.length(); i++){\n            char x = s.charAt(i);\n\n            if(x=='(' || x=='{' || x=='['){\n                stack.push(x);\n                continue;\n            }\n            else if(x==')' || x=='}' || x==']'){\n\n                if(stack.isEmpty())\n                    return false;\n\n                if(compare(stack.peek(), x))\n                    stack.pop();\n                else\n                    return false;\n            }\n        }\n\n        return stack.isEmpty();\n    }\n}",
   "difficulty": "Easy",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Valid Parentheses",
   "problemNumber": "20",
-  "submissionDate": "2026-12-07T16:02:30.450Z",
-  "submissionUrl": "https://leetcode.com/problems/valid-parentheses/"
+  "submissionDate": "2026-12-07T16:03:50.855Z",
+  "submissionUrl": "https://leetcode.com/problems/valid-parentheses/solutions/173832/valid-parentheses-by-leetcode-16v6/"
 }
