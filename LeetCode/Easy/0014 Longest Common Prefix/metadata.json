@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\n    public String longestCommonPrefix(String[] strs) {\n        String ans = strs[0];\n\n        for(int i = 1; i < strs.length; i++) {\n\n            while(!strs[i].startsWith(ans)) {\n                ans = ans.substring(0, ans.length()-1);\n\n                if(ans.isEmpty()) {\n                    return \"\";\n                }\n            }\n        }\n\n        return ans;\n    }\n}\n",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Longest Common Prefix",
+  "problemNumber": "14",
+  "submissionDate": "2026-12-10T18:15:05.639Z",
+  "submissionUrl": "https://leetcode.com/problems/longest-common-prefix/submissions/2214204602/"
+}
