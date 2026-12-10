@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int[] getConcatenation(int[] nums) {\n        int[] arr = new int[nums.length*2];\n        for(int i= 0 ; i < nums.length; i++){\n            arr[i] = nums[i];\n            arr[i+nums.length]=nums[i];\n        }\n        return arr;\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Concatenation of Array",
+  "problemNumber": "1929",
+  "submissionDate": "2026-12-10T18:02:57.873Z",
+  "submissionUrl": "https://leetcode.com/problems/concatenation-of-array/submissions/2214195356/"
+}
