@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int removeElement(int[] nums, int val) {\n        int i=0 , j=nums.length-1;\n        while(i<=j){\n            if(nums[i]!=val)\n            i++;\n            else if(nums[i]==val){\n                int temp = nums[i];\n                nums[i] = nums[j];\n                nums[j] = temp;\n                j--;\n            }\n            else\n            continue;\n        }\n        return i;\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Remove Element",
+  "problemNumber": "27",
+  "submissionDate": "2026-12-11T18:05:49.125Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-element/submissions/2214946308/"
+}
