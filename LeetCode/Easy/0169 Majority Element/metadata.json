@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int majorityElement(int[] nums) {\n        Arrays.sort(nums);\n        return nums[(nums.length-1)/2];\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Majority Element",
+  "problemNumber": "169",
+  "submissionDate": "2026-12-11T18:11:29.387Z",
+  "submissionUrl": "https://leetcode.com/problems/majority-element/submissions/2214950551/"
+}
