@@ -1,0 +1,10 @@
+{
+  "code": "class MyHashSet {\n    boolean []arr;\n    public MyHashSet() {\n        arr = new boolean[1000001];\n    }\n    \n    public void add(int key) {\n        arr[key]=true;\n    }\n    \n    public void remove(int key) {\n        arr[key]=false;\n    }\n    \n    public boolean contains(int key) {\n       return arr[key]; \n    }\n}\n\n/**\n * Your MyHashSet object will be instantiated and called as such:\n * MyHashSet obj = new MyHashSet();\n * obj.add(key);\n * obj.remove(key);\n * boolean param_3 = obj.contains(key);\n */",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Design HashSet",
+  "problemNumber": "705",
+  "submissionDate": "2026-12-12T05:58:44.972Z",
+  "submissionUrl": "https://leetcode.com/problems/design-hashset/"
+}
