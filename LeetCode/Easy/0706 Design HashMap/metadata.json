@@ -1,0 +1,10 @@
+{
+  "code": "class MyHashMap {\n    int[] values;\n    boolean[] exists;\n\n    public MyHashMap() {\n        values = new int[10000001];\n        exists = new boolean[10000001];\n    }\n    \n    public void put(int key, int value) {\n        values[key]=value;\n        exists[key]=true;\n    }\n    \n    public int get(int key) {\n        if(exists[key])\n        return values[key];\n        else\n        return -1;\n    }\n    \n    public void remove(int key) {\n        \n        exists[key] = false;\n    }\n}\n\n/**\n * Your MyHashMap object will be instantiated and called as such:\n * MyHashMap obj = new MyHashMap();\n * obj.put(key,value);\n * int param_2 = obj.get(key);\n * obj.remove(key);\n */",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Design HashMap",
+  "problemNumber": "706",
+  "submissionDate": "2026-12-12T06:48:25.381Z",
+  "submissionUrl": "https://leetcode.com/problems/design-hashmap/submissions/2215214214/"
+}
