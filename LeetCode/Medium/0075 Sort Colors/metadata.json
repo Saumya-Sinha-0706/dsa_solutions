@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public void sortColors(int[] nums) {\n        int i =0;\n        for(int j=0; j<nums.length ; j++ ){\n            if(nums[j]==0){\n                int temp = nums[i];\n                nums[i]=0;\n                nums[j]=temp;\n                i++;\n            }\n            j++;\n        }\n\n        for(int j=i; j<nums.length ; j++ ){\n            if(nums[j]==0){\n                int temp = nums[i];\n                nums[i]=0;\n                nums[j]=temp;\n                i++;\n            }\n            j++;\n        }\n    }\n}",
+  "code": "class Solution {\n    public void sortColors(int[] nums) {\n        int i =0;\n        for(int j=0; j<nums.length ; j++ ){\n            if(nums[j]==0){\n                int temp = nums[i];\n                nums[i]=0;\n                nums[j]=temp;\n                i++;\n            }\n            \n        }\n\n        for(int j=i; j<nums.length ; j++ ){\n            if(nums[j]==1){\n                int temp = nums[i];\n                nums[i]=1;\n                nums[j]=temp;\n                i++;\n            }\n            \n        }\n    }\n}",
   "difficulty": "Medium",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Sort Colors",
   "problemNumber": "75",
-  "submissionDate": "2026-12-13T17:52:37.986Z",
+  "submissionDate": "2026-12-13T17:53:51.363Z",
   "submissionUrl": "https://leetcode.com/problems/sort-colors/"
 }

@@ -8,17 +8,17 @@ class Solution {
                 nums[j]=temp;
                 i++;
             }
-            j++;
+            
         }
 
         for(int j=i; j<nums.length ; j++ ){
-            if(nums[j]==0){
+            if(nums[j]==1){
                 int temp = nums[i];
-                nums[i]=0;
+                nums[i]=1;
                 nums[j]=temp;
                 i++;
             }
-            j++;
+            
         }
     }
 }
