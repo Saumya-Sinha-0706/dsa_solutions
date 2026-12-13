@@ -3,11 +3,22 @@ class Solution {
         int i =0;
         for(int j=0; j<nums.length ; j++ ){
             if(nums[j]==0){
-                temp = nums[i];
+                int temp = nums[i];
                 nums[i]=0;
-                nums[j]=temp;\
-
+                nums[j]=temp;
+                i++;
             }
+            j++;
+        }
+
+        for(int j=i; j<nums.length ; j++ ){
+            if(nums[j]==0){
+                int temp = nums[i];
+                nums[i]=0;
+                nums[j]=temp;
+                i++;
+            }
+            j++;
         }
     }
 }
