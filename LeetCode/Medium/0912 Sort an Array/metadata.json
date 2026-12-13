@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\n\n    public void merge(int[] nums, int low, int mid, int high) {\n\n        int[] temp = new int[high - low + 1];\n\n        int i = low;\n        int j = mid + 1;\n        int k = 0;\n\n        // Compare elements from both halves\n        while(i <= mid && j <= high) {\n\n            if(nums[i] <= nums[j]) {\n                temp[k] = nums[i];\n                i++;\n            }\n            else {\n                temp[k] = nums[j];\n                j++;\n            }\n\n            k++;\n        }\n\n        // Copy remaining elements from left half\n        while(i <= mid) {\n            temp[k] = nums[i];\n            i++;\n            k++;\n        }\n\n        // Copy remaining elements from right half\n        while(j <= high) {\n            temp[k] = nums[j];\n            j++;\n            k++;\n        }\n\n        // Copy sorted elements back into original array\n        for(int x = 0; x < temp.length; x++) {\n            nums[low + x] = temp[x];\n        }\n    }\n\n    public void sort(int[] nums, int low, int high) {\n\n        if(low >= high) {\n            return;\n        }\n\n        int mid = low + (high - low) / 2;\n\n        sort(nums, low, mid);\n        sort(nums, mid + 1, high);\n\n        merge(nums, low, mid, high);\n    }\n\n    public int[] sortArray(int[] nums) {\n\n        sort(nums, 0, nums.length - 1);\n\n        return nums;\n    }\n}\n",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Sort an Array",
+  "problemNumber": "912",
+  "submissionDate": "2026-12-13T17:10:47.853Z",
+  "submissionUrl": "https://leetcode.com/problems/sort-an-array/"
+}
