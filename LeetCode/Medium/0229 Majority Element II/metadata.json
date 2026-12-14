@@ -1,0 +1,10 @@
+{
+  "code": "\nclass Solution {\n    public List<Integer> majorityElement(int[] nums) {\n        List<Integer> numbers = new ArrayList<>();\n        Map<Integer, Integer> map = new HashMap<>();\n\n        Arrays.sort(nums);\n\n        for(int i = 0; i < nums.length; i++) {\n            map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);\n        }\n\n        for(Map.Entry<Integer, Integer> entry : map.entrySet()) {\n            if(entry.getValue() > nums.length / 3) {\n                numbers.add(entry.getKey());\n            }\n        }\n\n        return numbers;\n    }\n}\n",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Majority Element II",
+  "problemNumber": "229",
+  "submissionDate": "2026-12-14T18:10:49.743Z",
+  "submissionUrl": "https://leetcode.com/problems/majority-element-ii/submissions/2217120744/"
+}
