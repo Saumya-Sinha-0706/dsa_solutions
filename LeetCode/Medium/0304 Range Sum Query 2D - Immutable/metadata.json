@@ -1,10 +1,10 @@
 {
-  "code": "\nclass NumMatrix {\n    int[][] prefix;\n\n    public NumMatrix(int[][] matrix) {\n        int m = matrix.length;\n        int n = matrix[0].length;\n\n        prefix = new int[m + 1][n + 1];\n\n        for (int i = 1; i <= m; i++) {\n            for (int j = 1; j <= n; j++) {\n                prefix[i][j] = matrix[i-1][j-1]\n                             + prefix[i-1][j]\n                             + prefix[i][j-1]\n                             - prefix[i-1][j-1];\n            }\n        }\n    }\n\n    public int sumRegion(int row1, int col1, int row2, int col2) {\n\n        return prefix[row2+1][col2+1]\n             - prefix[row1][col2+1]\n             - prefix[row2+1][col1]\n             + prefix[row1][col1];\n    }\n}\n",
+  "code": "class NumMatrix {\n    int prefix[][];\n    public NumMatrix(int[][] matrix) {\n        int m = matrix.length;\n        int n = matrix.length[0]\n    }\n    \n    public int sumRegion(int row1, int col1, int row2, int col2) {\n        \n    }\n}\n\n/**\n * Your NumMatrix object will be instantiated and called as such:\n * NumMatrix obj = new NumMatrix(matrix);\n * int param_1 = obj.sumRegion(row1,col1,row2,col2);\n */",
   "difficulty": "Medium",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Range Sum Query 2D - Immutable",
   "problemNumber": "304",
-  "submissionDate": "2026-12-15T14:39:52.771Z",
-  "submissionUrl": "https://leetcode.com/problems/range-sum-query-2d-immutable/submissions/2217730730/"
+  "submissionDate": "2026-12-15T14:41:44.052Z",
+  "submissionUrl": "https://leetcode.com/problems/range-sum-query-2d-immutable/"
 }
