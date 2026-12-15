@@ -1,0 +1,10 @@
+{
+  "code": "\nclass NumMatrix {\n    int[][] prefix;\n\n    public NumMatrix(int[][] matrix) {\n        int m = matrix.length;\n        int n = matrix[0].length;\n\n        prefix = new int[m + 1][n + 1];\n\n        for (int i = 1; i <= m; i++) {\n            for (int j = 1; j <= n; j++) {\n                prefix[i][j] = matrix[i-1][j-1]\n                             + prefix[i-1][j]\n                             + prefix[i][j-1]\n                             - prefix[i-1][j-1];\n            }\n        }\n    }\n\n    public int sumRegion(int row1, int col1, int row2, int col2) {\n\n        return prefix[row2+1][col2+1]\n             - prefix[row1][col2+1]\n             - prefix[row2+1][col1]\n             + prefix[row1][col1];\n    }\n}\n",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Range Sum Query 2D - Immutable",
+  "problemNumber": "304",
+  "submissionDate": "2026-12-15T14:38:25.938Z",
+  "submissionUrl": "https://leetcode.com/problems/range-sum-query-2d-immutable/"
+}
