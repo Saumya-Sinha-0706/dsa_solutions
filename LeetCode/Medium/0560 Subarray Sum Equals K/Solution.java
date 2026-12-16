@@ -11,7 +11,7 @@ class Solution {
             if(map.containsKey(remove)){
                 count+=map.get(remove);
             }
-            map.put(prefixSum, map.getOrDefault(remove));
+            map.put(prefixSum, map.getOrDefault(prefixSum, 0)+1);
         }
         return count;
     }
