@@ -8,10 +8,11 @@ class Solution {
         for(int i =0;i<n;i++){
             prefixSum+=nums[i];
             int remove = prefixSum-k;
-            if(map.contains(remove)){
+            if(map.containsKey(remove)){
                 count+=map.get(remove);
             }
-            map.put(prefix)
+            map.put(prefixSum, map.getOrDefault(remove));
         }
+        return count;
     }
 }
