@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        int n = nums.length;\n        HashMap<Integer, Integer> map = new HashMap<>();\n        int prefixSum =0;\n        int count = 0;\n        map.put(0,1);\n        for(int i =0;i<n;i++){\n            prefixSum+=nums[i];\n            int remove = prefixSum-k;\n            if(map.contains())\n        }\n    }\n}",
+  "code": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        int n = nums.length;\n        HashMap<Integer, Integer> map = new HashMap<>();\n        int prefixSum =0;\n        int count = 0;\n        map.put(0,1);\n        for(int i =0;i<n;i++){\n            prefixSum+=nums[i];\n            int remove = prefixSum-k;\n            if(map.contains(remove)){\n                count+=map.get(remove);\n            }\n            map.put(prefix)\n        }\n    }\n}",
   "difficulty": "Medium",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Subarray Sum Equals K",
   "problemNumber": "560",
-  "submissionDate": "2026-12-16T17:43:19.742Z",
+  "submissionDate": "2026-12-16T17:44:18.291Z",
   "submissionUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
 }
