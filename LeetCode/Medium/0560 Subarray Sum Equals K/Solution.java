@@ -7,7 +7,8 @@ class Solution {
         map.put(0,1);
         for(int i =0;i<n;i++){
             prefixSum+=nums[i];
-            int remove = pre
+            int remove = prefixSum-k;
+            if(map.contains())
         }
     }
 }
