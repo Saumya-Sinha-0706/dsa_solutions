@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        \n    }\n}",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Subarray Sum Equals K",
+  "problemNumber": "560",
+  "submissionDate": "2026-12-16T17:31:33.850Z",
+  "submissionUrl": "https://leetcode.com/problems/subarray-sum-equals-k/description/"
+}
