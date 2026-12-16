@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        \n    }\n}",
+  "code": "class Solution {\n    public int subarraySum(int[] nums, int k) {\n        int n = nums.length;\n        HashMap<Inte>\n    }\n}",
   "difficulty": "Medium",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Subarray Sum Equals K",
   "problemNumber": "560",
-  "submissionDate": "2026-12-16T17:34:03.837Z",
-  "submissionUrl": "https://leetcode.com/problems/subarray-sum-equals-k/submissions/2060980465/"
+  "submissionDate": "2026-12-16T17:40:12.106Z",
+  "submissionUrl": "https://leetcode.com/problems/subarray-sum-equals-k/"
 }
