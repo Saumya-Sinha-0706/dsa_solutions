@@ -8,7 +8,10 @@ class Solution {
         }
         
         for(; i<nums.length; i++){
-            if(nums[i]!=num){
+            if(nums[i] < num) {
+                continue;
+            }
+            if(nums[i] > num) {
                 return num;
             }
             num++;

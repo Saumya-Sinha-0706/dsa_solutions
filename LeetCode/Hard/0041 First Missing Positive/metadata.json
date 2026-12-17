@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        Arrays.sort(nums);\n        int num = 1;\n        int i =0;\n        while(i < nums.length && nums[i] <= 0){\n            i++;\n        }\n        \n        for(; i<nums.length; i++){\n            if(nums[i]!=num){\n                return num;\n            }\n            num++;\n        }\n        return num;\n    }\n}",
+  "code": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        Arrays.sort(nums);\n        int num = 1;\n        int i =0;\n        while(i < nums.length && nums[i] <= 0){\n            i++;\n        }\n        \n        for(; i<nums.length; i++){\n            if(nums[i] < num) {\n                continue;\n            }\n            if(nums[i] > num) {\n                return num;\n            }\n            num++;\n        }\n        return num;\n    }\n}",
   "difficulty": "Hard",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "First Missing Positive",
   "problemNumber": "41",
-  "submissionDate": "2026-12-17T18:15:09.277Z",
+  "submissionDate": "2026-12-17T18:16:23.185Z",
   "submissionUrl": "https://leetcode.com/problems/first-missing-positive/"
 }
