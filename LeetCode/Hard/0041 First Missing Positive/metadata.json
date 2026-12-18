@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        Arrays.sort(nums);\n        int num = 1;\n        int i =0;\n        while(i < nums.length && nums[i] <= 0){\n            i++;\n        }\n        \n        for(; i<nums.length; i++){\n            if(nums[i] < num) {\n                continue;\n            }\n            if(nums[i] > num) {\n                return num;\n            }\n            num++;\n        }\n        return num;\n    }\n}",
+  "code": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n\n        int i = 0;\n\n        while(i < nums.length) {\n\n            int correct = nums[i] - 1;\n\n            if(nums[i] > 0 && nums[i] <= nums.length\n               && nums[i] != nums[correct]) {\n\n                int temp = nums[i];\n                nums[i] = nums[correct];\n                nums[correct] = temp;\n\n            }\n            else {\n                i++;\n            }\n        }\n\n        for(i = 0; i < nums.length; i++) {\n            if(nums[i] != i + 1) {\n                return i + 1;\n            }\n        }\n\n        return nums.length + 1;\n    }\n}",
   "difficulty": "Hard",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "First Missing Positive",
   "problemNumber": "41",
-  "submissionDate": "2026-12-17T21:05:08.880Z",
-  "submissionUrl": "https://leetcode.com/problems/first-missing-positive/submissions/2219371976/"
+  "submissionDate": "2026-12-18T18:26:24.003Z",
+  "submissionUrl": "https://leetcode.com/problems/first-missing-positive/"
 }
