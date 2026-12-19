@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public void reverseString(char[] s) {\n        char temp;\n        for(int i=0;i<s.length/2;i++){\n            temp = s[i];\n            s[i]=s[s.length-i-1];\n            s[s.length-i-1]=temp;\n        }\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Reverse String",
+  "problemNumber": "344",
+  "submissionDate": "2026-12-19T18:15:05.774Z",
+  "submissionUrl": "https://leetcode.com/problems/reverse-string/submissions/2220729180/"
+}
