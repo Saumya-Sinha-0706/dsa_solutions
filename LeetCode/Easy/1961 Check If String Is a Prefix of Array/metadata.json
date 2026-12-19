@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public boolean isPrefixString(String s, String[] words) {\n        for(int i = 0;i<s.length(); i++){\n            for(String word: words){\n                for\n            }\n        }\n        String str = String.join(\"\",words);\n        return (s.equals(str.substring(0,s.length())));\n    }\n}",
+  "code": "class Solution {\n    public boolean isPrefixString(String s, String[] words) {\n        int count = s.length();\n            for(String word: words){\n                for(int j=)\n            }\n        String str = String.join(\"\",words);\n        return (s.equals(str.substring(0,s.length())));\n    }\n}",
   "difficulty": "Easy",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Check If String Is a Prefix of Array",
   "problemNumber": "1961",
-  "submissionDate": "2026-12-19T18:27:35.390Z",
+  "submissionDate": "2026-12-19T18:28:18.694Z",
   "submissionUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/?envType=daily-question&envId=2026-12-19"
 }
