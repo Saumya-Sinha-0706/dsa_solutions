@@ -5,7 +5,9 @@ class Solution {
             str.append(word);
             if(str.length()==s.length())
             return true;
-            
+            if(str.length()>s.length())
+            return false;
         }
+        return false;
     }
 }
