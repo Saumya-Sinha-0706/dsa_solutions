@@ -4,7 +4,7 @@ class Solution {
         for(String word: words){
             str.append(word);
             if(str.length()==s.length())
-            return true;
+            return str.equals();
             if(str.length()>s.length())
             return false;
         }
