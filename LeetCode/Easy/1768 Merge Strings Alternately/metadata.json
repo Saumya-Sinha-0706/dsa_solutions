@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public String mergeAlternately(String word1, String word2) {\n        StringBuilder str = new StringBuilder();\n        int n = Math.max(word1.length(), word2.length());\n\n        for (int i = 0; i < n; i++) {\n            if (i < word1.length()) {\n                str.append(word1.charAt(i));\n            }\n            if (i < word2.length()) {\n                str.append(word2.charAt(i));\n            }\n        }\n\n        return str.toString();\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Merge Strings Alternately",
+  "problemNumber": "1768",
+  "submissionDate": "2026-12-20T18:35:43.444Z",
+  "submissionUrl": "https://leetcode.com/problems/merge-strings-alternately/submissions/2221398635/"
+}
