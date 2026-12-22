@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public boolean validPalindrome(String s) {\n        int l = 0, r = s.length() - 1;\n\n        while (l < r) {\n            if (s.charAt(l) != s.charAt(r)) {\n                return isPal(s, l + 1, r) || isPal(s, l, r - 1);\n            }\n            l++;\n            r--;\n        }\n        return true;\n    }\n\n    private boolean isPal(String s, int l, int r) {\n        while (l < r) {\n            if (s.charAt(l) != s.charAt(r)) {\n                return false;\n            }\n            l++;\n            r--;\n        }\n        return true;\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Valid Palindrome II",
+  "problemNumber": "680",
+  "submissionDate": "2026-12-22T18:00:58.151Z",
+  "submissionUrl": "https://leetcode.com/problems/valid-palindrome-ii/"
+}
