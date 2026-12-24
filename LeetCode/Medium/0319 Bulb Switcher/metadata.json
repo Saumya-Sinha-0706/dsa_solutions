@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int bulbSwitch(int n) {\n        return (int) Math.sqrt(n);\n    }\n}\n",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Bulb Switcher",
+  "problemNumber": "319",
+  "submissionDate": "2026-12-24T19:11:45.035Z",
+  "submissionUrl": "https://leetcode.com/problems/bulb-switcher/?envType=daily-question&envId=2026-12-24"
+}
