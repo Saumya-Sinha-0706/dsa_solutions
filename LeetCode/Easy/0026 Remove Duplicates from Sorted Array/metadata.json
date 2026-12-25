@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int removeDuplicates(int[] nums) {\n        if(nums.length ==0){\n            return 0;\n        }\n        int\n        int i =0;\n        for(int j =0; j< nums.length-1 ; j++){\n            if(nums[j]==nums[j+1]){\n\n            }\n        }\n    }\n}",
+  "code": "class Solution {\n    public int removeDuplicates(int[] nums) {\n        if(nums.length ==0){\n            return 0;\n        }\n        int i =0;\n        for(int j =0; j< nums.length-1 ; j++){\n            if(nums[j]!=nums[j+1]){\n                nums[i]=nums[j];\n                i++\n            }\n        }\n    }\n}",
   "difficulty": "Easy",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Remove Duplicates from Sorted Array",
   "problemNumber": "26",
-  "submissionDate": "2026-12-25T08:41:16.793Z",
+  "submissionDate": "2026-12-25T08:42:20.447Z",
   "submissionUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
 }
