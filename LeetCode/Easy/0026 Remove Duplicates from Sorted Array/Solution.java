@@ -7,8 +7,9 @@ class Solution {
         for(int j =0; j< nums.length-1 ; j++){
             if(nums[j]!=nums[j+1]){
                 nums[i]=nums[j];
-                i++
+                i++;
             }
         }
+        return i+1;
     }
 }
