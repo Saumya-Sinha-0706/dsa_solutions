@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public void merge(int[] nums1, int m, int[] nums2, int n) {\n        if(m==0){\n            nums1[0] = nums2[0];\n        }\n        int j =0;\n        for(int i=m; i<(m+n); i++){\n            nums1[i] = nums2[j];\n            j++;\n        }\n        Arrays.sort(nums1);\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Merge Sorted Array",
+  "problemNumber": "88",
+  "submissionDate": "2026-12-28T17:25:31.306Z",
+  "submissionUrl": "https://leetcode.com/problems/merge-sorted-array/submissions/2226845415/"
+}
