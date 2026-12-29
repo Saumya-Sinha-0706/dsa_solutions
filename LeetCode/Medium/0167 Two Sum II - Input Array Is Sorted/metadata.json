@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int[] twoSum(int[] numbers, int target) {\n       int a=0;\n       int b = numbers.length-1;\n       w \n    }\n}",
+  "code": "class Solution {\n    public int[] twoSum(int[] numbers, int target) {\n       int a=0;\n       int b = numbers.length-1;\n       while(a<b){\n        int sum = numbers[a]+numbers[b];\n        if(sum==target){\n            return new int[]{a+1,b+1};\n        }\n        if(sum<target)\n        a+\n       } \n    }\n}",
   "difficulty": "Medium",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Two Sum II - Input Array Is Sorted",
   "problemNumber": "167",
-  "submissionDate": "2026-12-29T16:30:41.023Z",
+  "submissionDate": "2026-12-29T16:31:40.998Z",
   "submissionUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
 }

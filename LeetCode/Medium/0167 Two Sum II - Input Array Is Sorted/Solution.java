@@ -2,6 +2,13 @@ class Solution {
     public int[] twoSum(int[] numbers, int target) {
        int a=0;
        int b = numbers.length-1;
-       w 
+       while(a<b){
+        int sum = numbers[a]+numbers[b];
+        if(sum==target){
+            return new int[]{a+1,b+1};
+        }
+        if(sum<target)
+        a+
+       } 
     }
 }
