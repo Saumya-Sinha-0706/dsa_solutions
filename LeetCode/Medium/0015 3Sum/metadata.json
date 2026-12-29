@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public List<List<Integer>> threeSum(int[] nums) {\n        \n    }\n}",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "3Sum",
+  "problemNumber": "15",
+  "submissionDate": "2026-12-29T16:35:52.352Z",
+  "submissionUrl": "https://leetcode.com/problems/3sum/submissions/2053922373/"
+}
