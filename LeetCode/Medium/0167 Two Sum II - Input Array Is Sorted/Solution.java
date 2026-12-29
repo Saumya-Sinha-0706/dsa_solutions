@@ -7,8 +7,10 @@ class Solution {
         if(sum==target){
             return new int[]{a+1,b+1};
         }
-        if(sum<target)
-        a+
+        else if(sum<target)
+        a++;
+        else b--;
        } 
+       return new int[]{};
     }
 }
