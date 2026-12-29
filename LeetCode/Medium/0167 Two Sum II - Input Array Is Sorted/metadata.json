@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int[] twoSum(int[] numbers, int target) {\n        \n    }\n}",
+  "difficulty": "Medium",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Two Sum II - Input Array Is Sorted",
+  "problemNumber": "167",
+  "submissionDate": "2026-12-29T16:11:02.733Z",
+  "submissionUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/"
+}
