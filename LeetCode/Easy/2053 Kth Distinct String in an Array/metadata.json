@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public String kthDistinct(String[] arr, int k) {\n        Map<String, Integer> map = new HashMap<>();\n        for (String str : arr) {\n            map.put(str, map.getOrDefault(str, 0) + 1);\n        }\n        int i = 0;\n        for (String str : arr) {\n            if (frequencyMap.get(str) == 1) {\n                k--;\n            }\n            if (k == 0) {\n                return str;\n            }\n        }\n        return \"\";\n    }\n}",
+  "code": "class Solution {\n    public String kthDistinct(String[] arr, int k) {\n        Map<String, Integer> map = new HashMap<>();\n        for (String str : arr) {\n            map.put(str, map.getOrDefault(str, 0) + 1);\n        }\n        for (String str : arr) {\n            if (map.get(str) == 1) {\n                k--;\n            }\n            if (k == 0) {\n                return str;\n            }\n        }\n        return \"\";\n    }\n}",
   "difficulty": "Easy",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Kth Distinct String in an Array",
   "problemNumber": "2053",
-  "submissionDate": "2026-12-30T17:58:19.940Z",
+  "submissionDate": "2026-12-30T18:00:01.988Z",
   "submissionUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/?envType=daily-question&envId=2026-12-30"
 }
