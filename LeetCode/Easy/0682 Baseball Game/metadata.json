@@ -1,10 +1,10 @@
 {
-  "code": "class Solution {\n    public int calPoints(String[] operations) {\n        int i = 0;\n        int[] ans = new int[operations.length];\n        for (String ch : operations) {\n            if (ch.equals(\"+\")) {\n                ans[i++] = ans[i - 1] + ans[i - 2];  \n            } else if (ch.equals(\"D\")) {\n                ans[i] = ans[i - 1] * 2;\n                i++;\n            } else if (ch.equals(\"C\")) {\n                ans[--i] = 0;\n            } else {\n                ans[i++] = Integer.parseInt(ch);\n            }\n        }\n        return Arrays.stream(ans).sum();\n    }\n}",
+  "code": "import java.util.Arrays;\n\nclass Solution {\n    public int calPoints(String[] operations) {\n        int i = 0;\n        int[] ans = new int[operations.length];\n\n        for (String ch : operations) {\n            if (ch.equals(\"+\")) {\n                ans[i] = ans[i - 1] + ans[i - 2];\n                i++;\n            } else if (ch.equals(\"D\")) {\n                ans[i] = ans[i - 1] * 2;\n                i++;\n            } else if (ch.equals(\"C\")) {\n                ans[--i] = 0;\n            } else {\n                ans[i++] = Integer.parseInt(ch);\n            }\n        }\n\n        return Arrays.stream(ans).sum();\n    }\n}",
   "difficulty": "Easy",
   "language": "java",
   "platform": "LeetCode",
   "problemName": "Baseball Game",
   "problemNumber": "682",
-  "submissionDate": "2026-12-30T17:47:17.319Z",
-  "submissionUrl": "https://leetcode.com/problems/baseball-game/submissions/2228368591/"
+  "submissionDate": "2026-12-30T17:48:43.213Z",
+  "submissionUrl": "https://leetcode.com/problems/baseball-game/submissions/2228369657/"
 }
