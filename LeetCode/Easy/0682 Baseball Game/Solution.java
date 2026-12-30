@@ -2,11 +2,9 @@ class Solution {
     public int calPoints(String[] operations) {
         int i = 0;
         int[] ans = new int[operations.length];
-
         for (String ch : operations) {
             if (ch.equals("+")) {
-                ans[i] = ans[i - 1] + ans[i - 2];
-                i++;
+                ans[i++] = ans[i - 1] + ans[i - 2];  
             } else if (ch.equals("D")) {
                 ans[i] = ans[i - 1] * 2;
                 i++;
@@ -16,11 +14,6 @@ class Solution {
                 ans[i++] = Integer.parseInt(ch);
             }
         }
-
-        int sum = 0;
-        for (int j = 0; j < i; j++) {
-            sum += ans[j];
-        }
-        return sum;
+        return Arrays.stream(ans).sum();
     }
 }
