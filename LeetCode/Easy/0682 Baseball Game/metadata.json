@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\n    public int calPoints(String[] operations) {\n        int i = 0;\n        int[] ans = new int[operations.length];\n\n        for (String ch : operations) {\n            if (ch.equals(\"+\")) {\n                ans[i] = ans[i - 1] + ans[i - 2];\n                i++;\n            } else if (ch.equals(\"D\")) {\n                ans[i] = ans[i - 1] * 2;\n                i++;\n            } else if (ch.equals(\"C\")) {\n                ans[--i] = 0;\n            } else {\n                ans[i++] = Integer.parseInt(ch);\n            }\n        }\n\n        int sum = 0;\n        for (int j = 0; j < i; j++) {\n            sum += ans[j];\n        }\n        return sum;\n    }\n}",
+  "difficulty": "Easy",
+  "language": "java",
+  "platform": "LeetCode",
+  "problemName": "Baseball Game",
+  "problemNumber": "682",
+  "submissionDate": "2026-12-30T17:45:33.524Z",
+  "submissionUrl": "https://leetcode.com/problems/baseball-game/"
+}
